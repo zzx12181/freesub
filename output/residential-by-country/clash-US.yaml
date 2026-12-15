@@ -5,18 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
-  server: 66.132.239.9
-  port: 1443
+  server: 172.66.47.45
+  port: 2083
   udp: true
   type: vless
-  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
-  flow: xtls-rprx-vision
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
   tls: true
-  reality-opts:
-    public-key: VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4
-    short-id: c0056ef5
-  servername: v1-dy.ixigua.com
-  client-fingerprint: firefox
+  servername: wk1.f1w.de5.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: wk1.f1w.de5.net
 proxy-groups:
 - name: PROXIES
   type: select

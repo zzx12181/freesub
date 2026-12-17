@@ -34,7 +34,7 @@ proxies:
   type: trojan
   password: UX82473651
   sni: glad-mallard.otter826.click
-  skip-cert-verify: false
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select

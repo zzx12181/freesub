@@ -39,7 +39,7 @@ proxies:
   sni: liked-doe.otter826.click
   skip-cert-verify: false
 - name: 🇦🇺 澳大利亚 (Australia) 05 - xiaohe
-  server: 87.121.33.113
+  server: glad-mallard.otter826.click
   port: 443
   udp: true
   type: trojan

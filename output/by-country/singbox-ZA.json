@@ -46,18 +46,6 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇿🇦 南非 (South Africa) 05 - xiaohe",
-      "server": "152.175.12.244",
-      "server_port": 55619,
-      "password": "02bc16fa-86f3-4f12-8d83-132264bfd20d",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.biliimg.com",
-        "insecure": true
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -65,8 +53,7 @@
         "🇿🇦 南非 (South Africa) 01 - xiaohe",
         "🇿🇦 南非 (South Africa) 02 - xiaohe",
         "🇿🇦 南非 (South Africa) 03 - xiaohe",
-        "🇿🇦 南非 (South Africa) 04 - xiaohe",
-        "🇿🇦 南非 (South Africa) 05 - xiaohe"
+        "🇿🇦 南非 (South Africa) 04 - xiaohe"
       ]
     },
     {
@@ -76,8 +63,7 @@
         "🇿🇦 南非 (South Africa) 01 - xiaohe",
         "🇿🇦 南非 (South Africa) 02 - xiaohe",
         "🇿🇦 南非 (South Africa) 03 - xiaohe",
-        "🇿🇦 南非 (South Africa) 04 - xiaohe",
-        "🇿🇦 南非 (South Africa) 05 - xiaohe"
+        "🇿🇦 南非 (South Africa) 04 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -40,18 +40,16 @@ proxies:
     headers:
       Host: aws23-5f99.ir-learn.com
 - name: 🇮🇪 爱尔兰 (Ireland) 04 - xiaohe
-  server: 51.24.252.205
-  port: 443
+  server: 151.245.149.17
+  port: 1270
   udp: true
-  type: vless
-  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: aws94-bffb.ir-learn.com
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
 - name: 🇮🇪 爱尔兰 (Ireland) 05 - xiaohe
   server: 63.33.112.153
   port: 443

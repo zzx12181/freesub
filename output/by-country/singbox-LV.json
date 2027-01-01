@@ -6,6 +6,19 @@
     {
       "type": "vmess",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe",
+      "server": "87.82.206.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe",
       "server": "87.82.206.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -18,38 +31,15 @@
     },
     {
       "type": "vmess",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe",
-      "server": "87.82.206.6",
-      "server_port": 11371,
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe",
+      "server": "87.82.206.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe",
-      "server": "31.58.46.233",
-      "server_port": 443,
-      "password": "YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm",
-      "tls": {
-        "enabled": true,
-        "server_name": "lv.bloody-vpn.fun",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "reserve"
       }
     },
     {
@@ -74,21 +64,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe",
-      "server": "87.82.206.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 06 - xiaohe",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe",
       "server": "31.76.104.19",
       "server_port": 2083,
       "uuid": "c41d4411-a8d7-4ac4-83ed-4f0398f171ed",
@@ -104,6 +81,29 @@
       "transport": {
         "type": "ws",
         "path": "/vless-ws"
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 06 - xiaohe",
+      "server": "31.58.46.233",
+      "server_port": 443,
+      "password": "YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm",
+      "tls": {
+        "enabled": true,
+        "server_name": "lv.bloody-vpn.fun",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "reserve"
       }
     },
     {
